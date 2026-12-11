@@ -1,0 +1,5 @@
+usuario_teste
+admin_lab
+operador_lab
+analista_lab
+suporte_lab
